@@ -2,7 +2,7 @@ namespace HighwayToDone;
 
 public enum Prioritet
 {
-    Låg,
+    Lag,
     Medel,
-    Hög
+    Hog
 }

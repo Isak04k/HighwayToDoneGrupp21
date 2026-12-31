@@ -6,5 +6,5 @@ public enum Kategori
     Resa, // tåg, buss eller flyg
     Boende, // hotell?
     Jobb, // Ledigt från jobbet
-    Övrigt // t.ex. panta burkar, byta gitarrsträngar
+    Ovrigt // t.ex. panta burkar, byta gitarrsträngar
 }
